@@ -1,0 +1,75 @@
+[
+  {
+    "id": "classic-demo",
+    "title": "灯塔与车站（经典格式）",
+    "create_time": 1763424000,
+    "update_time": 1763424060,
+    "current_node": "node-3",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "parent": null,
+        "children": [
+          "node-1"
+        ],
+        "message": null
+      },
+      "node-1": {
+        "id": "node-1",
+        "parent": "root",
+        "children": [
+          "node-2",
+          "node-3"
+        ],
+        "message": {
+          "id": "node-1",
+          "author": {
+            "role": "user"
+          },
+          "create_time": 1763424005,
+          "content": {
+            "parts": [
+              "给小说选一个开场。"
+            ]
+          }
+        }
+      },
+      "node-2": {
+        "id": "node-2",
+        "parent": "node-1",
+        "children": [],
+        "message": {
+          "id": "node-2",
+          "author": {
+            "role": "assistant"
+          },
+          "create_time": 1763424010,
+          "reasoning_content": "比较两种空间意象的叙事张力。",
+          "content": {
+            "parts": [
+              "先从潮湿的旧车站写起，列车晚点三分钟。"
+            ]
+          }
+        }
+      },
+      "node-3": {
+        "id": "node-3",
+        "parent": "node-1",
+        "children": [],
+        "message": {
+          "id": "node-3",
+          "author": {
+            "role": "assistant"
+          },
+          "create_time": 1763424020,
+          "reasoning_content": "改用海边灯塔意象，突出孤立感。",
+          "content": {
+            "parts": [
+              "雾停在灯塔第三级台阶，守塔人合上了旧怀表。"
+            ]
+          }
+        }
+      }
+    }
+  }
+]

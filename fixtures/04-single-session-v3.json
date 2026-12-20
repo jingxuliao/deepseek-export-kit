@@ -1,0 +1,79 @@
+{
+  "id": "demo",
+  "title": "灯塔与车站",
+  "pinned": false,
+  "inserted_at": "2026-11-18T00:00:00Z",
+  "updated_at": "2026-11-18T00:00:20Z",
+  "current_message_id": 3,
+  "messages": [
+    {
+      "id": 1,
+      "parent_id": null,
+      "role": "USER",
+      "status": "FINISHED",
+      "thinking_enabled": false,
+      "search_enabled": false,
+      "accumulated_token_usage": 0,
+      "inserted_at": "2026-11-18T00:00:00Z",
+      "fragments": [
+        {
+          "type": "REQUEST",
+          "content": "给小说选一个开场。"
+        },
+        {
+          "type": "FILE",
+          "files": [
+            {
+              "id": "img",
+              "file_name": "pixel.png",
+              "file_size": 68,
+              "export_path": "chat_sessions/demo_files/img_pixel.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "parent_id": 1,
+      "role": "ASSISTANT",
+      "status": "FINISHED",
+      "thinking_enabled": true,
+      "search_enabled": false,
+      "accumulated_token_usage": 128,
+      "inserted_at": "2026-11-18T00:00:10Z",
+      "fragments": [
+        {
+          "type": "THINK",
+          "content": "比较两种空间意象的叙事张力。",
+          "elapsed_secs": 4
+        },
+        {
+          "type": "RESPONSE",
+          "content": "先从潮湿的旧车站写起，列车晚点三分钟。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "parent_id": 1,
+      "role": "ASSISTANT",
+      "status": "FINISHED",
+      "thinking_enabled": true,
+      "search_enabled": false,
+      "accumulated_token_usage": 128,
+      "inserted_at": "2026-11-18T00:00:20Z",
+      "fragments": [
+        {
+          "type": "THINK",
+          "content": "改用海边灯塔意象，突出孤立感。",
+          "elapsed_secs": 4
+        },
+        {
+          "type": "RESPONSE",
+          "content": "雾停在灯塔第三级台阶，守塔人合上了旧怀表。"
+        }
+      ]
+    }
+  ]
+}
