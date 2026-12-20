@@ -87,8 +87,8 @@ python3 -m unittest discover -s tests -p "test_*.py" -v
 
 | 遇到的现象 / 报错 | 真实原因 | 推荐处理方式 |
 | --- | --- | --- |
-| **「不再支持超过 7 天不活跃的长对话进行续聊」** | 原网页窗口对久未活跃的长会话停止原地追问，但历史内容仍在 | 单条对话：复制公开分享链接到 [分享链接预览器](https://jingxuliao.com/tools/share-continue/?src=github) 直接接着聊；多条对话：在 DeepSeek 导出数据后整包迁移（详见[7 天不活跃续聊指南](https://jingxuliao.com/guides/deepseek-7-day-inactive/?src=github)） |
-| **「当前对话长度已达上限，请开启新对话」** | 单窗口累计上下文触顶，继续原地追加被拒 | 用分享链接或导出包迁出上下文后，在支持长对话滑动窗口/摘要衔接的环境继续（详见[长度上限续聊指南](https://jingxuliao.com/guides/deepseek-length-limit/?src=github)） |
+| **「不再支持超过 7 天不活跃的长对话进行续聊」** | 原网页窗口对久未活跃的长会话停止原地追问，但历史内容仍在 | 单条对话：复制公开分享链接到 [分享链接预览器](https://jingxuliao.com/tools/share-continue/?src=github) 直接接着聊；多条对话：在 DeepSeek 导出数据后整包迁移（详见[7 天不活跃续聊指南](https://jingxuliao.com/guides/deepseek-chat-read-only/?src=github)） |
+| **「当前对话长度已达上限，请开启新对话」** | 单窗口累计上下文触顶，继续原地追加被拒 | 用分享链接或导出包迁出上下文后，在支持长对话滑动窗口/摘要衔接的环境继续（详见[长度上限续聊指南](https://jingxuliao.com/guides/deepseek-limit-continue/?src=github)） |
 | **别人的 DeepSeek 分享链接只有文字、没有「继续对话」按钮** | 官方分享页目前主要面向只读展示 | 把分享链接贴进 [鲸续聊首页](https://jingxuliao.com/?src=github) 先免登录核对最后一轮内容，再决定是否接着往下问 |
 | **导入 `.zip` 提示「非有效压缩包」或 `HTML_NOT_ARCHIVE`** | 在手机邮箱/微信内点下载时，存下来的是登录跳转网页而非真正的 ZIP，或系统自动解压后选错了文件 | 先跑 `python3 deepseek_export_kit.py inspect <文件>` 看诊断码；手机找回原包见[iPhone/安卓找回导出 ZIP 指南](https://jingxuliao.com/guides/deepseek-zip-mobile/?src=github) |
 | **双击 `conversations.json` 全是挤在一行的代码** | JSON 是机器交换格式，含转义换行与树状节点 ID | 离线批量转可读文档用本仓库 `export` 命令；在浏览器里按气泡翻阅和搜索原话用[本地阅读器](https://jingxuliao.com/viewer/?src=github)（详见[`conversations.json` 打开指南](https://jingxuliao.com/guides/open-conversations-json/?src=github)） |
